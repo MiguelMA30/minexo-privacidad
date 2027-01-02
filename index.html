@@ -40,8 +40,9 @@
 
   <h2>Qué datos guarda la app</h2>
   <p>Tareas, eventos, notas, hábitos, ánimo, ciclo menstrual, gimnasio, comida, gastos, viajes, las fotos que
-  eliges de tu galería y los adjuntos que añades. Todo se guarda en tu dispositivo, en una base de datos
-  cifrada. No se sube a ningún servidor nuestro: no tenemos ninguno.</p>
+  eliges de tu galería y los adjuntos que añades. Todo se guarda en tu dispositivo: los textos, en una base de
+  datos cifrada; las fotos y portadas, como archivos en el espacio privado de la app, al que otras apps no pueden
+  entrar. No se sube a ningún servidor nuestro: no tenemos ninguno.</p>
 
   <h2>Datos que salen del dispositivo</h2>
   <p>Solo cuando usas una función que necesita información de internet, y si tienes activados los
@@ -53,7 +54,10 @@
     <li>Productos y alimentos: Open Food Facts y sus proyectos hermanos. Al escanear un código de barras se
       envía ese número, para traer la ficha del producto.</li>
     <li>Recetas: Wikipedia y Wikimedia Commons. Se envía el nombre del plato, para buscar su foto.</li>
-    <li>Arte: Art Institute of Chicago, Cleveland Museum of Art, Wikimedia Commons y Wikidata.</li>
+    <li>Arte: Art Institute of Chicago, Cleveland Museum of Art, The Metropolitan Museum of Art (Nueva York), Wikipedia,
+      Wikimedia Commons y Wikidata. A los museos solo se envía lo que escribes en el buscador. Las imágenes de los
+      cuadros se descargan de Wikimedia Commons; si pones el widget del cuadro del día o el fondo que cambia cada
+      día, se descargan también las de la semana siguiente.</li>
     <li>Juegos: Steam (información pública de videojuegos) y Wikipedia. Las fotos de los minijuegos de fechas
       y lugares se descargan de Wikimedia Commons; en esas descargas no se envía nada tuyo.</li>
   </ul>
@@ -64,7 +68,7 @@
 
   <h2>«En línea» con tus vínculos (opcional)</h2>
   <p>Está apagado por defecto. Si lo activas en Tu gente, la app usa Firebase (Google) para que tus vínculos te
-  vean conectada o conectado y os paséis el chat, las tarjetas, la casa compartida, la lista de cosas para ver juntos, las jugadas y los puntos de
+  vean conectada o conectado y os paséis el chat, las tarjetas, la casa compartida, la lista de cosas para ver juntos, los cuadros que elegís en «Museo a dos», las jugadas y los puntos de
   la liga de la semana aunque no estéis en la misma wifi. Si activas «En línea», las personas con las que te conectas ven el nombre que le has puesto a tu personaje. Puede ser inventado: no hace falta que sea tu nombre real.</p>
   <ul>
     <li><strong>Qué se guarda en el servidor:</strong> el contenido cifrado de extremo a extremo con la clave de
@@ -97,14 +101,20 @@
     <li><strong>Red local:</strong> encontrar el móvil de tu pareja o amigos en la misma wifi para compartir
       datos directamente entre los dos dispositivos.</li>
     <li><strong>Sensor de movimiento</strong> (acelerómetro, sin permiso especial): agitar o inclinar el móvil
-      en algunos juegos, la hucha, la plaza, la portada, la estantería de Ocio, la bienvenida y el editor de tu personaje. Se lee en el momento;
+      en algunos juegos, la hucha, la plaza, la portada, la estantería de Ocio, los cuadros de Arte, la bienvenida y el editor de tu personaje. Se lee en el momento;
       no se guarda ni se envía.</li>
+    <li><strong>Fondo de pantalla:</strong> la app solo lo cambia si se lo pides con un cuadro de Arte. No lee ni
+      guarda el fondo que tenías.</li>
+    <li><strong>Tus fotos en Arte:</strong> «Tu foto, a lo pintor» la transforma dentro del móvil, sin enviarla. Las
+      fotos de tus visitas a museos se quedan en la app y en tus copias.</li>
+    <li><strong>Compartir:</strong> las tarjetas de cuadros salen de la app solo cuando eliges a quién mandarlas.</li>
     <li><strong>Widgets:</strong> si los añades a la pantalla de inicio, el de «Hoy» muestra solo cifras, nunca
       títulos ni notas. El de «Lo próximo» muestra el título y la hora de tus próximos eventos, y el de
       «Hábitos», el nombre de los de hoy. El de «Sigue viendo» muestra el título y la portada de lo que tienes a
-      medias en Ocio: cualquiera que vea tu pantalla podrá leerlos. Para que el sistema
+      medias en Ocio: cualquiera que vea tu pantalla podrá leerlos. El de Arte solo enseña el cuadro del día, que no
+      es un dato tuyo. Para que el sistema
       pueda dibujarlos, la app guarda esos textos fuera de la base cifrada, en su espacio privado del móvil, solo
-      mientras el widget está puesto. Si tienes PIN, los widgets solo indican que la app está bloqueada; los
+      mientras el widget está puesto. Si tienes PIN, los demás widgets solo indican que la app está bloqueada; los
       módulos con candado no salen en ellos.</li>
   </ul>
 
