@@ -47,7 +47,9 @@
   <p>Solo cuando usas una función que necesita información de internet, y si tienes activados los
   «conectores externos», la app envía <strong>lo que buscas</strong> al servicio público correspondiente:</p>
   <ul>
-    <li>Pelis, series y libros: Cinemeta (Stremio), TVmaze, Wikipedia y Open Library.</li>
+    <li>Pelis, series y libros: Cinemeta (Stremio), TVmaze, Wikipedia, Wikidata y Open Library. Al escanear el código de un
+      libro se envía ese número (ISBN) a Open Library. Las guías de capítulos de las series que sigues se
+      actualizan solas cada pocos días: se envía a TVmaze el nombre de la serie o su número en IMDb.</li>
     <li>Productos y alimentos: Open Food Facts y sus proyectos hermanos. Al escanear un código de barras se
       envía ese número, para traer la ficha del producto.</li>
     <li>Recetas: Wikipedia y Wikimedia Commons. Se envía el nombre del plato, para buscar su foto.</li>
@@ -62,7 +64,7 @@
 
   <h2>«En línea» con tus vínculos (opcional)</h2>
   <p>Está apagado por defecto. Si lo activas en Tu gente, la app usa Firebase (Google) para que tus vínculos te
-  vean conectada o conectado y os paséis el chat, las tarjetas, la casa compartida, las jugadas y los puntos de
+  vean conectada o conectado y os paséis el chat, las tarjetas, la casa compartida, la lista de cosas para ver juntos, las jugadas y los puntos de
   la liga de la semana aunque no estéis en la misma wifi. Si activas «En línea», las personas con las que te conectas ven el nombre que le has puesto a tu personaje. Puede ser inventado: no hace falta que sea tu nombre real.</p>
   <ul>
     <li><strong>Qué se guarda en el servidor:</strong> el contenido cifrado de extremo a extremo con la clave de
@@ -84,7 +86,7 @@
   <h2>Permisos y sensores</h2>
   <ul>
     <li><strong>Cámara:</strong> leer códigos QR y de barras, también el QR con el que pasas tu personaje a otro
-      móvil. Las imágenes no se guardan ni se envían. Ese QR lleva el aspecto y el nombre de tu personaje: quien
+      móvil, y leer el texto de una página para guardar una frase (el móvil lo reconoce sin internet). Las imágenes no se guardan ni se envían. Ese QR lleva el aspecto y el nombre de tu personaje: quien
       lo escanee verá los dos. El QR con el que pasas tu estilo solo lleva colores, tipo de letra, formas y
       diseño.</li>
     <li><strong>Micrófono:</strong> practicar la pronunciación en Idiomas. La grabación se queda en el
@@ -95,11 +97,12 @@
     <li><strong>Red local:</strong> encontrar el móvil de tu pareja o amigos en la misma wifi para compartir
       datos directamente entre los dos dispositivos.</li>
     <li><strong>Sensor de movimiento</strong> (acelerómetro, sin permiso especial): agitar o inclinar el móvil
-      en algunos juegos, la hucha, la plaza, la portada, la bienvenida y el editor de tu personaje. Se lee en el momento;
+      en algunos juegos, la hucha, la plaza, la portada, la estantería de Ocio, la bienvenida y el editor de tu personaje. Se lee en el momento;
       no se guarda ni se envía.</li>
     <li><strong>Widgets:</strong> si los añades a la pantalla de inicio, el de «Hoy» muestra solo cifras, nunca
       títulos ni notas. El de «Lo próximo» muestra el título y la hora de tus próximos eventos, y el de
-      «Hábitos», el nombre de los de hoy: cualquiera que vea tu pantalla podrá leerlos. Para que el sistema
+      «Hábitos», el nombre de los de hoy. El de «Sigue viendo» muestra el título y la portada de lo que tienes a
+      medias en Ocio: cualquiera que vea tu pantalla podrá leerlos. Para que el sistema
       pueda dibujarlos, la app guarda esos textos fuera de la base cifrada, en su espacio privado del móvil, solo
       mientras el widget está puesto. Si tienes PIN, los widgets solo indican que la app está bloqueada; los
       módulos con candado no salen en ellos.</li>
